@@ -1,0 +1,7 @@
+{
+  "death_ascend":   { "sounds": ["angelrespawn:death_ascend"],   "subtitle": "subtitles.angelrespawn.death_ascend" },
+  "choir_descent":  { "sounds": [ { "name": "angelrespawn:choir_descent", "stream": true } ], "subtitle": "subtitles.angelrespawn.choir_descent" },
+  "harp_gliss":     { "sounds": ["angelrespawn:harp_gliss"],     "subtitle": "subtitles.angelrespawn.harp_gliss" },
+  "wing_flap":      { "sounds": ["angelrespawn:wing_flap"],      "subtitle": "subtitles.angelrespawn.wing_flap" },
+  "holy_impact":    { "sounds": ["angelrespawn:holy_impact"],    "subtitle": "subtitles.angelrespawn.holy_impact" }
+}
